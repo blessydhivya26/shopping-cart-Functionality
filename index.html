@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grocery Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🥦 Grocery Shopping Cart</h1>
+  </header>
+
+  <main>
+    <!-- Product Section -->
+    <section class="products">
+      <h2>Available Items</h2>
+
+      <div class="product">
+        <img src="images\apples.jpg" alt="Apple">
+        <h3>Apples</h3>
+        <p>₹120 / kg</p>
+        <button class="add-to-cart" data-name="Apples" data-price="120">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images\milk.jpg" alt="Milk">
+        <h3>Milk (1L)</h3>
+        <p>₹60</p>
+        <button class="add-to-cart" data-name="Milk" data-price="60">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images\tomato.jpg" alt="Tomato">
+        <h3>Tomatoes</h3>
+        <p>₹50 / kg</p>
+        <button class="add-to-cart" data-name="Tomatoes" data-price="50">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images\rice.jpg" alt="Rice">
+        <h3>Rice (1kg)</h3>
+        <p>₹80</p>
+        <button class="add-to-cart" data-name="Rice" data-price="80">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images\eggs.jpg" alt="Eggs">
+        <h3>Eggs (Dozen)</h3>
+        <p>₹90</p>
+        <button class="add-to-cart" data-name="Eggs" data-price="90">Add to Cart</button>
+      </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart">
+      <h2>Your Cart 🛒</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Price (₹)</th>
+            <th>Quantity</th>
+            <th>Total</th>
+            <th>Remove</th>
+          </tr>
+        </thead>
+        <tbody id="cart-items"></tbody>
+      </table>
+
+      <div class="cart-total">
+        <h3>Total Amount: ₹<span id="total-price">0</span></h3>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
